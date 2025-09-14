@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MarketSpark AI - The AI Co-Pilot for Brands</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="main-bg">
+
+    <header class="sticky top-0 z-50 bg-black/30 backdrop-blur-lg border-b border-slate-800/50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <a href="#launchpad" class="flex items-center">
+                        <span class="text-2xl font-black gradient-text">MarketSpark</span>
+                    </a>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-6 text-sm">
+                    <a href="#launchpad" class="nav-link text-slate-300 hover:text-white transition">Launchpad</a>
+                    <a href="#mission" class="nav-link text-slate-300 hover:text-white transition">The Mission</a>
+                    <a href="#generator" class="nav-link text-slate-300 hover:text-white transition">Generator</a>
+                    <a href="#toolkit" class="nav-link text-slate-300 hover:text-white transition">Toolkit</a>
+                </div>
+                <a href="#generator" class="hidden md:block bg-slate-50 text-slate-900 font-bold py-2 px-5 rounded-lg text-sm hover:bg-slate-200 transition-colors">Launch Now</a>
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="hamburger-button" class="inline-flex items-center justify-center p-2 rounded-md text-slate-400 hover:text-white hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white" aria-controls="mobile-menu" aria-expanded="false">
+                        <span class="sr-only">Open main menu</span>
+                        <!-- Icon when menu is closed -->
+                        <svg id="hamburger-open-icon" class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                        <!-- Icon when menu is open -->
+                        <svg id="hamburger-close-icon" class="hidden h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Mobile menu, show/hide based on menu state. -->
+        <div class="md:hidden hidden bg-slate-900/95 backdrop-blur-sm" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#launchpad" class="mobile-nav-link block text-slate-300 hover:bg-slate-700 hover:text-white px-3 py-2 rounded-md text-base font-medium">Launchpad</a>
+                <a href="#mission" class="mobile-nav-link block text-slate-300 hover:bg-slate-700 hover:text-white px-3 py-2 rounded-md text-base font-medium">The Mission</a>
+                <a href="#generator" class="mobile-nav-link block text-slate-300 hover:bg-slate-700 hover:text-white px-3 py-2 rounded-md text-base font-medium">Generator</a>
+                <a href="#toolkit" class="mobile-nav-link block text-slate-300 hover:bg-slate-700 hover:text-white px-3 py-2 rounded-md text-base font-medium">Toolkit</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <section id="launchpad" class="text-center py-24 sm:py-40 fade-in-section">
+            <h1 class="text-5xl sm:text-6xl lg:text-7xl font-black text-white leading-tight tracking-tighter">
+                Your Brand, but <br class="hidden sm:block" /> <span class="gradient-text">Amplified by AI</span>.
+            </h1>
+            <p class="mt-6 max-w-2xl mx-auto text-lg text-slate-400">
+                Stop chasing trends. Create them. MarketSpark is the AI co-pilot for brands that get it. Generate scroll-stopping campaigns in seconds.
+            </p>
+            <div class="mt-10 flex justify-center">
+                <a href="#generator" class="glow-button font-bold py-4 px-10 rounded-full text-lg">
+                    Start Generating for Free
+                </a>
+            </div>
+        </section>
+
+        <section id="mission" class="py-20 fade-in-section">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-left">
+                    <h2 class="text-4xl sm:text-5xl font-black text-white tracking-tighter">The <span class="gradient-text">Mission</span></h2>
+                    <p class="mt-4 text-lg text-slate-400">
+                        Big-budget marketing is a walled garden. We’re here to tear it down. MarketSpark was built for the solo creators, the indie brands, and the ambitious startups who have incredible ideas but not an army of marketers.
+                    </p>
+                    <p class="mt-4 text-lg text-slate-400">
+                        Our goal is to give you the same AI firepower as the big players, making high-impact marketing accessible to everyone. This isn't just a tool; it's a rebellion against boring, expensive marketing.
+                    </p>
+                </div>
+                <div class="card-bg p-8 rounded-2xl flex items-center justify-center h-full min-h-[250px]">
+                    <div class="w-48 h-48 relative animate-pulse">
+                        <div class="absolute inset-0 bg-purple-500 rounded-full opacity-50 blur-2xl"></div>
+                        <div class="absolute inset-4 bg-sky-500 rounded-full opacity-50 blur-2xl animation-delay-2000"></div>
+                        <div class="absolute inset-8 bg-emerald-500 rounded-full opacity-50 blur-2xl animation-delay-4000"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="generator" class="py-20 fade-in-section">
+            <div class="max-w-4xl mx-auto">
+                <div class="card-bg p-8 sm:p-10 rounded-2xl shadow-2xl border border-slate-700/50">
+                    <h2 class="text-3xl font-bold text-center mb-2 text-white">The Co-Pilot</h2>
+                    <p class="text-center text-slate-400 mb-8">Drop your details. Get the magic.</p>
+
+                    <div class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <input id="businessName" type="text" placeholder="Your brand's name..." class="w-full p-4 rounded-lg form-input transition">
+                            <input id="businessType" type="text" placeholder="What you do..." class="w-full p-4 rounded-lg form-input transition">
+                        </div>
+                        <textarea id="promotionGoal" rows="3" placeholder="What's the vibe? The promo? The big idea?" class="w-full p-4 rounded-lg form-input transition"></textarea>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                             <input id="targetAudience" type="text" placeholder="Who's it for?" class="w-full p-4 rounded-lg form-input transition">
+                            <div class="relative">
+                                <select id="toneOfVoice" class="w-full p-4 rounded-lg form-input transition appearance-none pr-10">
+                                    <option>Friendly & Casual</option>
+                                    <option>Professional & Polished</option>
+                                    <option>Witty & Humorous</option>
+                                    <option>Excited & Energetic</option>
+                                    <option>Luxurious & Elegant</option>
+                                </select>
+                                <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-slate-500">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="pt-2">
+                            <label class="block text-sm font-medium text-slate-300 mb-3 text-center">Which platforms?</label>
+                            <div class="grid grid-cols-2 sm:grid-cols-4 gap-x-4 gap-y-3 max-w-lg mx-auto">
+                                <label class="flex items-center space-x-2 cursor-pointer justify-center">
+                                    <input type="checkbox" name="platform" value="Instagram" class="form-checkbox h-5 w-5 rounded">
+                                    <span class="text-slate-300">Instagram</span>
+                                </label>
+                                <label class="flex items-center space-x-2 cursor-pointer justify-center">
+                                    <input type="checkbox" name="platform" value="TikTok" class="form-checkbox h-5 w-5 rounded">
+                                    <span class="text-slate-300">TikTok</span>
+                                </label>
+                                <label class="flex items-center space-x-2 cursor-pointer justify-center">
+                                    <input type="checkbox" name="platform" value="X (Twitter)" class="form-checkbox h-5 w-5 rounded">
+                                    <span class="text-slate-300">X / Twitter</span>
+                                </label>
+                                 <label class="flex items-center space-x-2 cursor-pointer justify-center">
+                                    <input type="checkbox" name="platform" value="Facebook" class="form-checkbox h-5 w-5 rounded">
+                                    <span class="text-slate-300">Facebook</span>
+                                </label>
+                                <label class="flex items-center space-x-2 cursor-pointer justify-center">
+                                    <input type="checkbox" name="platform" value="LinkedIn" class="form-checkbox h-5 w-5 rounded">
+                                    <span class="text-slate-300">LinkedIn</span>
+                                </label>
+                                <label class="flex items-center space-x-2 cursor-pointer justify-center">
+                                    <input type="checkbox" name="platform" value="Pinterest" class="form-checkbox h-5 w-5 rounded">
+                                    <span class="text-slate-300">Pinterest</span>
+                                </label>
+                                <label class="flex items-center space-x-2 cursor-pointer justify-center">
+                                    <input type="checkbox" name="platform" value="Snapchat" class="form-checkbox h-5 w-5 rounded">
+                                    <span class="text-slate-300">Snapchat</span>
+                                </label>
+                                <label class="flex items-center space-x-2 cursor-pointer justify-center">
+                                    <input type="checkbox" name="platform" value="Telegram" class="form-checkbox h-5 w-5 rounded">
+                                    <span class="text-slate-300">Telegram</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p id="validation-error" class="text-red-400 text-center mt-6 hidden"></p>
+
+                    <button id="generateBtn" class="mt-6 w-full bg-slate-50 text-slate-900 hover:bg-slate-200 text-black font-bold py-4 px-8 rounded-lg text-lg transition-all duration-300 flex items-center justify-center">
+                        <span id="btn-text">Generate Content</span>
+                        <svg id="btn-spinner" class="animate-spin ml-3 h-5 w-5 text-slate-900 hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>
+                    </button>
+                </div>
+
+                 <div id="outputContainer" class="mt-12 min-h-[200px] relative">
+                    <div id="loader" class="hidden absolute inset-0 items-center justify-center">
+                         <div class="flex flex-col items-center">
+                            <div class="loader"></div>
+                            <p class="mt-4 text-slate-400">AI is cookin'...</p>
+                         </div>
+                    </div>
+                    <div id="results" class="hidden">
+                        <h3 class="text-2xl font-bold text-center mb-6 text-white">Your Marketing Kit</h3>
+                        <div class="border-b border-slate-800 flex justify-center mb-6">
+                            <div id="socialTab" class="tab active" onclick="switchTab('social')">Social Media</div>
+                            <div id="emailTab" class="tab" onclick="switchTab('email')">Email</div>
+                            <div id="adsTab" class="tab" onclick="switchTab('ads')">Ad Copy</div>
+                        </div>
+
+                        <div id="socialContent" class="tab-content active"></div>
+                        <div id="emailContent" class="tab-content"></div>
+                        <div id="adsContent" class="tab-content"></div>
+                    </div>
+                    <div id="error" class="hidden text-center p-8 card-bg rounded-lg">
+                        <h4 class="text-xl font-bold text-red-400">Yikes. Something went wrong.</h4>
+                        <p class="text-slate-400 mt-2">The AI is probably swamped. Give it another shot in a sec.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ad Banner -->
+        <div class="my-16 max-w-4xl mx-auto h-24 adsense-banner fade-in-section">
+            <p>Ad Placeholder - 728x90</p>
+        </div>
+
+        <section id="toolkit" class="py-20 fade-in-section">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-black text-white tracking-tighter">The <span class="gradient-text">AI Toolkit</span></h2>
+                <p class="mt-4 max-w-2xl mx-auto text-lg text-slate-400">Go beyond content generation. Outsmart the competition.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="card-bg p-8 rounded-2xl">
+                    <div class="text-3xl mb-4">#️⃣</div>
+                    <h3 class="text-xl font-bold text-white mb-2">Hashtag Genius</h3>
+                    <p class="text-slate-400 mb-4">Generate categorized hashtags for maximum reach on any topic.</p>
+                    <input id="hashtagTopic" type="text" placeholder="Enter a topic..." class="w-full p-3 rounded-lg form-input transition mb-3">
+                    <button id="generateHashtagsBtn" class="w-full bg-slate-800 hover:bg-slate-700 text-white font-bold py-2 px-4 rounded-lg transition-colors flex items-center justify-center">
+                        <span id="hashtag-btn-text">Generate</span>
+                        <svg id="hashtag-spinner" class="animate-spin ml-2 h-5 w-5 text-white hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>
+                    </button>
+                    <div id="hashtagsResult" class="mt-4 text-sm"></div>
+                </div>
+                <div class="card-bg p-8 rounded-2xl">
+                    <div class="text-3xl mb-4">📈</div>
+                    <h3 class="text-xl font-bold text-white mb-2">Trend Spotter</h3>
+                    <p class="text-slate-400 mb-4">Find trending angles and viral-worthy ideas before they blow up.</p>
+                    <input id="trendTopic" type="text" placeholder="Enter a topic..." class="w-full p-3 rounded-lg form-input transition mb-3">
+                    <button id="spotTrendsBtn" class="w-full bg-slate-800 hover:bg-slate-700 text-white font-bold py-2 px-4 rounded-lg transition-colors flex items-center justify-center">
+                        <span id="trend-btn-text">Spot Trends</span>
+                        <svg id="trend-spinner" class="animate-spin ml-2 h-5 w-5 text-white hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>
+                    </button>
+                     <div id="trendsResult" class="mt-4 text-sm"></div>
+                </div>
+                <div class="card-bg p-8 rounded-2xl">
+                    <div class="text-3xl mb-4">♻️</div>
+                    <h3 class="text-xl font-bold text-white mb-2">Content Repurposer</h3>
+                    <p class="text-slate-400 mb-4">Transform one piece of content into a dozen platform-specific posts.</p>
+                    <textarea id="repurposeContentInput" rows="3" placeholder="Paste a link or text..." class="w-full p-3 rounded-lg form-input transition mb-3"></textarea>
+                    <button id="repurposeContentBtn" class="w-full bg-slate-800 hover:bg-slate-700 text-white font-bold py-2 px-4 rounded-lg transition-colors flex items-center justify-center">
+                        <span id="repurpose-btn-text">Repurpose</span>
+                        <svg id="repurpose-spinner" class="animate-spin ml-2 h-5 w-5 text-white hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>
+                    </button>
+                    <div id="repurposeResult" class="mt-4 text-sm"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="py-20 fade-in-section">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-black text-white tracking-tighter">The <span class="gradient-text">Unfair Advantage</span></h2>
+                <p class="mt-4 max-w-2xl mx-auto text-lg text-slate-400">Less busywork, more building your empire.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="card-bg p-8 rounded-2xl"><div class="text-3xl mb-4">⚡️</div><h3 class="text-xl font-bold text-white mb-2">Instant Ideas</h3><p class="text-slate-400">Go from a blank page to a full campaign in the time it takes to make coffee. No more staring at a blinking cursor.</p></div>
+                <div class="card-bg p-8 rounded-2xl"><div class="text-3xl mb-4">🎯</div><h3 class="text-xl font-bold text-white mb-2">Voice-Tuned Content</h3><p class="text-slate-400">The AI learns your brand's voice. Generate content that sounds like you, not like a robot.</p></div>
+                <div class="card-bg p-8 rounded-2xl"><div class="text-3xl mb-4">📈</div><h3 class="text-xl font-bold text-white mb-2">Data-Driven Hooks</h3><p class="text-slate-400">We analyze what works. Your content is optimized for engagement before you even hit post.</p></div>
+            </div>
+        </section>
+        
+        <!-- Ad Banner -->
+        <div class="my-16 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="h-48 adsense-banner fade-in-section"><p>Ad Placeholder<br>300x250</p></div>
+            <div class="h-48 adsense-banner fade-in-section"><p>Ad Placeholder<br>300x250</p></div>
+            <div class="h-48 adsense-banner fade-in-section"><p>Ad Placeholder<br>300x250</p></div>
+        </div>
+
+    </main>
+
+    <footer class="mt-20 border-t border-slate-800/50">
+        <div class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8 text-center text-slate-500">
+            <p>&copy; 2025 MarketSpark. Built for the new wave of builders.</p>
+        </div>
+    </footer>
+
+    <div id="toast" class="fixed bottom-5 right-5 bg-green-500 text-white py-2 px-4 rounded-lg shadow-lg opacity-0 transition-all duration-300 transform translate-y-2">
+        Copied to clipboard!
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
+
